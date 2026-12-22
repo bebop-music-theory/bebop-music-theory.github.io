@@ -30,7 +30,7 @@ open it, the app shows our address, with a button that copies it.
 ## Reminders do not arrive
 
 Reminders need notifications allowed for Bebop in iOS Settings, under
-Notifications. Then turn on Practice Reminder in the app's Settings. A reminder is
+Notifications. Then turn on Reminders in the app's Settings. A reminder is
 skipped on a day you have already practiced.
 
 ## Starting over

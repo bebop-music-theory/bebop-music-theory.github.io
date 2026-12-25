@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Privacy Policy
 
-**Bebop** · Last updated December 21, 2026
+**Bebop** · Last updated December 24, 2026
 
 Bebop keeps your practice history and settings on your iPhone. It has no
 account, no ads, no analytics service and no tracking, and it works without
@@ -36,9 +36,12 @@ what to practice next:
   which practices you started and from where, any practice you left early,
   with the question you stopped at, how long you had been practicing and
   how many you had right, each setting you changed and what you changed it
-  to, and how long after first opening the app you started and finished a
-  first practice. Nothing in it names you or your iPhone. The date you
-  first opened the app is kept until you delete the app.
+  to, what you answered when you first opened the app (what to practice
+  first, whether to play on the keyboard, and whether you wanted reminders),
+  whether you allowed notifications for them, and how long after first
+  opening the app you started and finished a first practice. Nothing in it
+  names you or your iPhone. The date you first opened the app is kept until
+  you delete the app.
 
 The app sends none of this by itself, to us or to anyone else, and we
 cannot see it. It reaches us only in an email you send from the app,
@@ -52,8 +55,9 @@ We have no access to it.
 ## Reminders
 
 If you turn on reminders, the app schedules them on your iPhone. They are
-not sent from a server, and turning them on shares nothing with us. You can
-turn them off in the app's Settings or in iOS Settings.
+not sent from a server, and turning them on sends us nothing. Whether you
+turned them on is in the usage log, which reaches us only if you email us.
+You can turn them off in the app's Settings or in iOS Settings.
 
 ## If you email us
 
@@ -107,8 +111,9 @@ data).
 
 If you chose on your iPhone to share analytics with app developers, Apple
 gives us combined figures about the app, such as how many people installed
-it and how often it crashed. These figures do not identify you, and Apple
-collects them under its own privacy policy. You can change this in iOS
+it. It also gives us reports of crashes and hangs, with the iPhone model and
+iOS version. Neither the figures nor the reports identify you, and Apple
+collects both under its own privacy policy. You can change this in iOS
 Settings, under Privacy & Security, Analytics & Improvements.
 
 ## What the app does not do

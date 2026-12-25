@@ -19,7 +19,7 @@ tap Send.
 
 ## Sending feedback
 
-In the app, open Settings and tap Send Feedback. It opens an email to us with a file attached, Bebop Diagnostics: your
+On Profile, tap the gear, then Send Feedback. It opens an email to us with a file attached, Bebop Diagnostics: your
 practice history and a 90-day log of how you've used the app, with nothing
 that names you or your iPhone. The email's last line says so, and you can
 delete the file before sending. Write
@@ -29,9 +29,11 @@ open it, the app shows our address, with a button that copies it.
 
 ## Reminders do not arrive
 
-Reminders need notifications allowed for Bebop in iOS Settings, under
-Notifications. Then turn on Reminders in the app's Settings. A reminder is
-skipped on a day you have already practiced.
+On Profile, tap the gear to open Settings. If it shows Turn On
+Notifications, tap it and allow them in iOS Settings; if not, check that
+Reminders is on. A reminder is skipped on a day you have already practiced.
+After a week without a practice they come less often, then stop until you
+practice again.
 
 ## Starting over
 

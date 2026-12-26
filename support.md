@@ -47,7 +47,9 @@ again with empty progress: your levels, streak, practice history, favorites,
 Mixed Practice choices and usage log are cleared, and settings stay. The file
 that could not be opened is kept on your iPhone until you use Reset Progress
 or have started over three more times. With Not Now, nothing you practice is
-saved, and the app asks again the next time it opens.
+saved, and the app asks again the next time it opens; Reset Progress then
+deletes the file that could not be opened, favorites and Mixed Practice
+choices included.
 
 ## Your progress on a new iPhone
 

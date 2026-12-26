@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Privacy Policy
 
-**Bebop** · Last updated December 24, 2026
+**Bebop** · Last updated December 26, 2026
 
 Bebop keeps your practice history and settings on your iPhone. It has no
 account, no ads, no analytics service and no tracking, and it works without
@@ -48,9 +48,9 @@ cannot see it. It reaches us only in an email you send from the app,
 described below.
 
 If you back up your iPhone, to iCloud or to a computer, this information is
-part of that backup, as other apps' data is. The backup is yours and is
-handled by Apple under [Apple's privacy policy](https://www.apple.com/legal/privacy/).
-We have no access to it.
+part of that backup, as other apps' data is. The backup is yours. Apple
+handles an iCloud backup under [Apple's privacy policy](https://www.apple.com/legal/privacy/);
+a backup on a computer stays there. We have no access to either.
 
 ## Reminders
 
@@ -109,12 +109,19 @@ data).
 
 ## Information from Apple
 
-If you chose on your iPhone to share analytics with app developers, Apple
-gives us combined figures about the app, such as how many people installed
-it. It also gives us reports of crashes and hangs, with the iPhone model and
-iOS version. Neither the figures nor the reports identify you, and Apple
-collects both under its own privacy policy. You can change this in iOS
-Settings, under Privacy & Security, Analytics & Improvements.
+Apple gives us combined figures about the app, such as how many times it was
+downloaded. If you chose on your iPhone to share analytics with app
+developers, those figures also cover how the app is used, and Apple gives us
+reports of crashes and hangs, with the iPhone model and iOS version. Neither the figures nor the reports identify you, and Apple
+collects both under its own privacy policy. You can change what you
+share in iOS Settings, under Privacy & Security, Analytics & Improvements.
+
+## This website
+
+This page and our support page are hosted by GitHub, which logs visitors' IP
+addresses for security, under
+[GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+We do not see those logs.
 
 ## What the app does not do
 
@@ -141,10 +148,12 @@ child under 13, we answer it once, then delete it.
 
 - **Reset Progress**, in the app's Settings, deletes your levels, streak,
   practice history and usage log. Your favorites, Mixed Practice choices,
-  settings and the date you first opened the app stay. It also deletes any
-  earlier progress the app set aside when you chose Start Over, favorites
-  and all.
-- Deleting the app from your iPhone deletes everything it saved.
+  settings and the date you first opened the app stay. It also deletes, favorites
+  and Mixed Practice choices included, any earlier progress the app set aside
+  when you chose Start Over, and saved progress that couldn't be opened if you
+  chose Not Now.
+- Deleting the app from your iPhone deletes everything it saved there. A
+  backup you made earlier may still hold a copy until you delete that backup.
 
 Neither of these deletes an email you already sent us, or its file. To have one deleted,
 write to the address below, from the address you sent it from if you can, and

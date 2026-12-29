@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Privacy Policy
 
-**Bebop** · Last updated December 26, 2026
+**Bebop** · Last updated December 28, 2026
 
 Bebop keeps your practice history and settings on your iPhone. It has no
 account, no ads, no analytics service and no tracking, and it works without
@@ -37,8 +37,8 @@ what to practice next:
   with the question you stopped at, how long you had been practicing and
   how many you had right, each setting you changed and what you changed it
   to, what you answered when you first opened the app (what to practice
-  first, whether to play on the keyboard, and whether you wanted reminders),
-  whether you allowed notifications for them, and how long after first
+  first, which clefs you read, whether to play on the keyboard, and whether
+  you wanted reminders), whether you allowed notifications for them, and how long after first
   opening the app you started and finished a first practice. Nothing in it
   names you or your iPhone. The date you first opened the app is kept until
   you delete the app.
